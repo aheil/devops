@@ -66,19 +66,13 @@ docker compose up -d
 docker container ls 
 ```
 
-
-
-<figure><img src="../.gitbook/assets/Bildschirmfoto 2026-12-02 um 11.13.03.png" alt=""><figcaption></figcaption></figure>
-
-
+<div align="left"><figure><img src="../.gitbook/assets/Bildschirmfoto 2026-12-02 um 11.13.03.png" alt=""><figcaption></figcaption></figure></div>
 
 Prüfen Sie das Log File des Containers&#x20;
 
 ```bash
 docker logs {container-id}
 ```
-
-###
 
 ### Prüfen
 
