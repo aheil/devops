@@ -7,7 +7,7 @@
 | **Hochschule:**          | `Hochschule Heilbronn`                                                                                                                                                                                         |
 | **Inhalte:**             | `Philosophie`                                                                                                                                                                                                  |
 | Startseite               | [https://liascript.github.io/course/?https://raw.githubusercontent.com/aheil/devops/master/README.md#1](https://liascript.github.io/course/?https://raw.githubusercontent.com/aheil/devops/master/README.md#1) |
-| **Link auf den GitHub:** | [https://github.com/aheil/devops/blob/main/lectures/03\_philosophie.md](03\_philosopie.md)                                                                                                                     |
+| **Link auf den GitHub:** | [https://github.com/aheil/devops/blob/main/lectures/03\_philosophie.md](https://github.com/aheil/devops/blob/main/lectures/03_philosopie.md)                                                                   |
 | **Autoren**              | @author                                                                                                                                                                                                        |
 
 ## Motivation
@@ -77,7 +77,7 @@ Quelle 2: KEYNOTE: Velocity and Volume (or Speed Wins) by Adrian Cockcroft, http
 
 **Der zentrale chronische Konflikt**
 
-![](../img/devops.03.chronischer\_konflikt.png)
+![](../.gitbook/assets/devops.03.chronischer_konflikt.png)
 
 \{{1\}}
 
@@ -121,7 +121,7 @@ Im Sprachgebrauch werden _dringlich_ und _wichtig_ oft und gerne vermischt…
 
 Ist das geplante Release _wichtiger_ als die Fehlkonfiguration der Firewall? Was ist _dringlicher_?
 
-![](../img/devops.03.dringlich\_wichtig.png)
+![](../.gitbook/assets/devops.03.dringlich_wichtig.png)
 
 ***
 
@@ -287,7 +287,7 @@ Für eine zügige Wertschöpfung...
 
 **Durchlaufzeiten**
 
-![](../img/devops.03.durchlaufzeiten.png)
+![](../.gitbook/assets/devops.03.durchlaufzeiten.png)
 
 * Da für den Kunden relevant, sind Durchlaufzeiten meist im Fokus von Prozessoptimierungen
 * Verhältnis von Verarbeitungszeit zu Durchlaufzeit ist wichtige Kennzahl für Effizienz
@@ -301,7 +301,7 @@ Für eine zügige Wertschöpfung...
 
 **Klassische Deployment Durchläufe**
 
-![](../img/devops.03.klassisches\_deployment.png)
+![](../.gitbook/assets/devops.03.klassisches_deployment.png)
 
 * Wochen bis Monate
 * Lange Laufzeiten erfordern Heldentaten
@@ -316,7 +316,7 @@ Für eine zügige Wertschöpfung...
 
 **Deployment-Durchlaufzeiten**
 
-![](../img/devops.03.deplyment\_durchlaufzeiten.png)
+![](../.gitbook/assets/devops.03.deplyment_durchlaufzeiten.png)
 
 * Deployment Durchlaufzeiten beginnen mit dem Check-In, enden mit dem Deployment und
 * sind Teil der Verarbeitungszeit.
@@ -368,7 +368,7 @@ Für eine zügige Wertschöpfung...
 
 \*\*%C/A am Beispiel \*\*
 
-![](../img/devops.03.ac.png)
+![](../.gitbook/assets/devops.03.ac.png)
 
 * Um möglichst schnelle Deployment Durchläufe zu erreichen ist eine hohe %C/A erforderlich
   * Wieviel kann ohne CAC getestet werden
@@ -396,7 +396,7 @@ Drei Wege als grundlegende Prinzipien für Verhaltensweisen und Muster in DevOps
 * Schnelles und kontinuierliches Feedback
 * Kultur des firmenweiten kontinuierlichen Lernens
 
-![](../img/devops.03.drei\_wege.png)
+![](../.gitbook/assets/devops.03.drei_wege.png)
 
 \[9] G. Kim, K. Behr, G. Spafford , Projekt Phoenix: Der Roman über IT und DevOps , O\`Reilly, 2015
 
@@ -418,7 +418,7 @@ In Technologiewerteketten ist nicht ersichtlich
 * Sprint-Planungs-Boards
 * Kanban Boards
 
-![](../img/devops.03.board.png)
+![](../.gitbook/assets/devops.03.board.png)
 
 > Mehr dazu später im Abschnitt Kanban.
 
@@ -503,7 +503,7 @@ Work in Progress limitieren:
 
 **Große Batch-Größen**
 
-![](../img/devops.03.grosse\_batch\_groessen.png)
+![](../.gitbook/assets/devops.03.grosse_batch_groessen.png)
 
 ***
 
@@ -513,7 +513,7 @@ Work in Progress limitieren:
 
 **Kleine Batch-Größen**
 
-![](../img/devops.03.kleine\_batch\_groessen.png)
+![](../.gitbook/assets/devops.03.kleine_batch_groessen.png)
 
 ***
 
@@ -541,7 +541,7 @@ Bei jeder Übergabe
 * Existiert die Gefahr von Wartezeiten
 * Geht Information verloren
 
-![](../img/devops.03.informationsverlust.png)
+![](../.gitbook/assets/devops.03.informationsverlust.png)
 
 > **Problem**: Ressourcen werden in unterschiedlichen Werteketten genutzt
 
@@ -572,7 +572,7 @@ Bei jeder Übergabe
 * Optimierungen vor dem Flaschenhals verschlimmern den Rückstau
 * Optimierungen nach dem Flaschenhals verschlimmern die Idle-Zeit
 
-\-![](../img/devops.03.flaschenhals.png)
+-![](../.gitbook/assets/devops.03.flaschenhals.png)
 
 ***
 

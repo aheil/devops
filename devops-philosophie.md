@@ -58,17 +58,16 @@ Quelle 2: KEYNOTE: Velocity and Volume (or Speed Wins) by Adrian Cockcroft, [htt
   * Änderungen sind nicht willkommen
   *   **Die Entwicklung kann nicht mehr auf Änderungen reagieren**
 
-      <figure><img src=".gitbook/assets/devops.03.chronischer_konflikt.png" alt=""><figcaption></figcaption></figure>
+      <figure><img src=".gitbook/assets/devops.03.chronischer_konflikt (1).png" alt=""><figcaption></figcaption></figure>
 
-Exkurs: Dringlich vs. Wichtig\
-
-
+Exkurs: Dringlich vs. Wichtig<br>
+---------------------------------
 
 m Sprachgebrauch werden _dringlich_ und _wichtig_ oft und gerne vermischt…
 
 Ist das geplante Release _wichtiger_ als die Fehlkonfiguration der Firewall? Was ist _dringlicher_?
 
-<figure><img src=".gitbook/assets/devops.03.dringlich_wichtig.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/devops.03.dringlich_wichtig (1).png" alt=""><figcaption></figcaption></figure>
 
 ## **Nicht-technische Konsequenzen**
 

@@ -23,7 +23,7 @@ Kanban System wurde sowohl für die Produktion als die Software Entwicklung adap
 
 > The kanban, a tool that describes **which and how many parts are used where and when, made just-in-time production possible**. The new kanban management system was adopted at all plants in 1963. By producing parts in accordance with the instructions on the kanban, **parts are delivered among the different plants only in the volumes needed, and inventories within each process can be eliminated**. As kanban came into widespread use, problems such as standardization of work and transport management were resolved one after another and production lines operated smoothly.
 
-Quelle: [Toyota](https://www.toyota-global.com/company/history\_of\_toyota/75years/text/entering\_the\_automotive\_business/chapter1/section4/item4.html)
+Quelle: [Toyota](https://www.toyota-global.com/company/history_of_toyota/75years/text/entering_the_automotive_business/chapter1/section4/item4.html)
 
 ## Drei Prinzipien
 
@@ -46,7 +46,7 @@ Quelle: [Toyota](https://www.toyota-global.com/company/history\_of\_toyota/75yea
 
 
 
-    <figure><img src=".gitbook/assets/devops.04.board.jpg" alt=""><figcaption><p>Rakuten Inc., <a href="https://commons.wikimedia.org/wiki/File:Lean_Kanban.jpg">https://commons.wikimedia.org/wiki/File:Lean_Kanban.jpg</a>, CC BY-SA 3.0 (<a href="https://creativecommons.org/licenses/by-sa/3.0">https://creativecommons.org/licenses/by-sa/3.0</a>)</p></figcaption></figure>
+    <figure><img src=".gitbook/assets/devops.04.board (1).jpg" alt=""><figcaption><p>Rakuten Inc., <a href="https://commons.wikimedia.org/wiki/File:Lean_Kanban.jpg">https://commons.wikimedia.org/wiki/File:Lean_Kanban.jpg</a>, CC BY-SA 3.0 (<a href="https://creativecommons.org/licenses/by-sa/3.0">https://creativecommons.org/licenses/by-sa/3.0</a>)</p></figcaption></figure>
 
 
 
@@ -62,11 +62,11 @@ Quelle: [Toyota](https://www.toyota-global.com/company/history\_of\_toyota/75yea
 
 ## Kanban Board - Beispielaufbau
 
-<figure><img src=".gitbook/assets/devops.04.board_aufbau.png" alt=""><figcaption><p>Kanban Board - Beispielaufbau</p></figcaption></figure>
+<figure><img src=".gitbook/assets/devops.04.board_aufbau (1).png" alt=""><figcaption><p>Kanban Board - Beispielaufbau</p></figcaption></figure>
 
 ## Enter & Exit Critera
 
-<figure><img src=".gitbook/assets/devops.04.enter_exit_criteria.png" alt=""><figcaption><p>Enter &#x26; Exit Criteria</p></figcaption></figure>
+<figure><img src=".gitbook/assets/devops.04.enter_exit_criteria (1).png" alt=""><figcaption><p>Enter &#x26; Exit Criteria</p></figcaption></figure>
 
 ## Priorisierung
 
@@ -86,8 +86,7 @@ Quelle: [Toyota](https://www.toyota-global.com/company/history\_of\_toyota/75yea
   * Anzahl an gerade in Bearbeitung befindlicher Aufgaben limitieren
   * Anzahl der Tickets
   * Typischerweise pro Spalte (in Bearbeitung, Test, Abnahme etc.)
-* \
-
+* <br>
 
 ## Little's Law
 
@@ -96,18 +95,17 @@ Quelle: [Toyota](https://www.toyota-global.com/company/history\_of\_toyota/75yea
   * Erst Ende der 1960er bewiesen
 * Bedeutung: Je mehr gleichzeitig bearbeitet wird, desto länger dauert die Fertigstellung aller »Work Items«
 
-<figure><img src=".gitbook/assets/devops.04.littleslaw.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/devops.04.littleslaw (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Auswirkung von Parallelität
 
-\
+<br>
 
-
-<figure><img src=".gitbook/assets/devops.04.parallelitaet.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/devops.04.parallelitaet (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Auswirkung von WiP-Limits
 
-<figure><img src=".gitbook/assets/devops.04.sequentiel.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/devops.04.sequentiel (1).png" alt=""><figcaption></figcaption></figure>
 
 ## WiP-Limit Wisdoms
 
@@ -128,12 +126,10 @@ Quelle: [Toyota](https://www.toyota-global.com/company/history\_of\_toyota/75yea
 * Schlechter für Entwicklung, da Aufgaben geschätzt werden müssen
 * WiP-Limits einhalten
 
-\
+<br>
 
-
-\
-
+<br>
 
 \
 \
-\
+<br>

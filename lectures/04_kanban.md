@@ -9,7 +9,7 @@
 | **Hochschule:**          | `Hochschule Heilbronn`                                                                                                                                                                                         |
 | **Inhalte:**             | `Kanban`                                                                                                                                                                                                       |
 | Startseite               | [https://liascript.github.io/course/?https://raw.githubusercontent.com/aheil/devops/master/README.md#1](https://liascript.github.io/course/?https://raw.githubusercontent.com/aheil/devops/master/README.md#1) |
-| **Link auf den GitHub:** | [https://github.com/aheil/devops/blob/main/lectures/04\_kanban.md](04\_kanban.md)                                                                                                                              |
+| **Link auf den GitHub:** | [https://github.com/aheil/devops/blob/main/lectures/04\_kanban.md](04_kanban.md)                                                                                                                               |
 | **Autoren**              | @author                                                                                                                                                                                                        |
 
 ### Ziele und Kompetenzen
@@ -71,7 +71,7 @@ Kanban System wurde sowohl für die Produktion als die Software Entwicklung adap
 
 **Beispielboard**
 
-![](../img/devops.04.board.jpg)
+![](../.gitbook/assets/devops.04.board.jpg)
 
 Bildquelle: Rakuten Inc., https://commons.wikimedia.org/wiki/File:Lean\_Kanban.jpg, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 
@@ -99,7 +99,7 @@ Bildquelle: Rakuten Inc., https://commons.wikimedia.org/wiki/File:Lean\_Kanban.j
 
 **Kanban Board - Beispielaufbau**
 
-![](../img/devops.04.board\_aufbau.png)
+![](../.gitbook/assets/devops.04.board_aufbau.png)
 
 ***
 
@@ -109,7 +109,7 @@ Bildquelle: Rakuten Inc., https://commons.wikimedia.org/wiki/File:Lean\_Kanban.j
 
 **Enter- & Exit-Kriterien**
 
-![](../img/devops.04.enter\_exit\_criteria.png)
+![](../.gitbook/assets/devops.04.enter_exit_criteria.png)
 
 ***
 
@@ -150,7 +150,7 @@ Bildquelle: Rakuten Inc., https://commons.wikimedia.org/wiki/File:Lean\_Kanban.j
   * Erst Ende der 1960er bewiesen
 * Bedeutung: Je mehr gleichzeitig bearbeitet wird, desto länger dauert die Fertigstellung aller »Work Items«
 
-![center](../img/devops.04.littleslaw.png)
+![center](../.gitbook/assets/devops.04.littleslaw.png)
 
 ***
 
@@ -160,7 +160,7 @@ Bildquelle: Rakuten Inc., https://commons.wikimedia.org/wiki/File:Lean\_Kanban.j
 
 **Auswirkung von Parallelität**
 
-![](../img/devops.04.parallelitaet.png)
+![](../.gitbook/assets/devops.04.parallelitaet.png)
 
 ***
 
@@ -170,7 +170,7 @@ Bildquelle: Rakuten Inc., https://commons.wikimedia.org/wiki/File:Lean\_Kanban.j
 
 **WiP-Limit**
 
-![](../img/devops.04.sequentiel.png)
+![](../.gitbook/assets/devops.04.sequentiel.png)
 
 ***
 

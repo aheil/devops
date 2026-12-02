@@ -52,24 +52,23 @@ Die Ausgangssituation stellt sich wie folgt dar:
 Gene Kim, Kevin Behr & George Spafford\
 Deutsche Ausgabe\
 O’Reilly, 2015\
-ISBN 978-3958751750\
-
+ISBN 978-3958751750<br>
 
 ## Motivation
 
 Wie wurde früher\*) Software entwickelt? Pro Technologie, Fachbereich, Einsatzgebiet ein eigenes Team:
 
-![Wie wurde früher Software entwickelt?](../img/devops.01.legacyteams.png)
+![Wie wurde früher Software entwickelt?](../.gitbook/assets/devops.01.legacyteams.png)
 
 \*) häufig ist dies auch heute noch der Fall
 
 Hierdurch entsteht ein hoher Abstimmungsbedarf, wenn etwas von einem anderen Team benötigt wird.
 
-![DevOps - Kommunikationswege](../img/devops.01.kommunikationswege.png)
+![DevOps - Kommunikationswege](../.gitbook/assets/devops.01.kommunikationswege.png)
 
 ### Der ewige Interessenskonflikt
 
-![DevOps - I want to get that done... ASAP as possible](../img/devops.01.asapmeme.jpg)
+![DevOps - I want to get that done... ASAP as possible](../.gitbook/assets/devops.01.asapmeme.jpg)
 
 Bildquelle: [https://imgflip.com/](https://imgflip.com/)
 
@@ -87,7 +86,7 @@ Um herauszufinden was DevOps ist, stellen wir uns einmal folgende Frage:
 
 * Ein _gemeinsames_ Produktteam
 
-![Cross-funktionales Team](../img/devops.01.crossfunctionalteam.png)
+![Cross-funktionales Team](../.gitbook/assets/devops.01.crossfunctionalteam.png)
 
 * Hinterfragen, welche Rolle im DevOps-Team eingenommen werden soll
 * Welche Fähigkeiten fehlen im Team?
@@ -121,7 +120,7 @@ Um herauszufinden was DevOps ist, stellen wir uns einmal folgende Frage:
 
 **Zielbild: T-Shaped Skills**
 
-![T-Shaped Skill](../img/devops.01.tshapedskill.png)
+<img src="../.gitbook/assets/devops.01.tshapedskill.png" alt="T-Shaped Skill" width="375">
 
 * Erstmals 1991 von David Guest eingeführt, von Tim Brown (CEO von IDEO Design Consultancy) für Bewerberprofile eingesetzt
 
@@ -135,7 +134,7 @@ Quelle: [https://corporatefinanceinstitute.com/resources/careers/soft-skills/t-s
 
 Beispiel: T-Shaped Skills
 
-![Beispiel: T-Shaped Skill](../img/devops.01.tshapedexample.png)
+![Beispiel: T-Shaped Skill](../.gitbook/assets/devops.01.tshapedexample.png)
 
 Weiterführende Artikel zu T-Shaped Skills (Drippy T-Shape Skill-Modell): https://synapsenstau.de/t-shaped-skills/
 
@@ -196,11 +195,11 @@ Wo werden Metriken eingesetzt?
 
 Continuous Integration
 
-![Continuous Integration](../img/devops.01.ci.png)
+![Continuous Integration](../.gitbook/assets/devops.01.ci.png)
 
 Continuous Deployment
 
-![Continuous Deployment](../img/devops.01.continuousdeployment.png)
+![Continuous Deployment](../.gitbook/assets/devops.01.continuousdeployment.png)
 
 **Feedback und verbessertes Lernen**
 
@@ -211,7 +210,7 @@ Continuous Deployment
 
 **Was gehört also alles dazu?**
 
-![DevOps - Was gehört alles dazu](../img/devops.01.bestandteile.png)
+![DevOps - Was gehört alles dazu](../.gitbook/assets/devops.01.bestandteile.png)
 
 **DevOps: Definition**
 

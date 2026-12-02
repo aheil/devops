@@ -1,4 +1,4 @@
-# DevOpy Historie
+# DevOps Historie
 
 ## Lernziele
 
@@ -78,4 +78,4 @@ DevOps wurde nicht erfunden, sondern basiert auf
 \
 \
 \
-\
+<br>

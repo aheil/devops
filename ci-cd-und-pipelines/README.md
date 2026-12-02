@@ -78,9 +78,8 @@ Um die Notwendigkeit von **Continuous Integration** zu verstehen hilft es sich v
 
 <figure><img src="../.gitbook/assets/devops.11.cd.de.png" alt=""><figcaption></figcaption></figure>
 
-Continuous Integration Best Practices\
-
-
+Continuous Integration Best Practices<br>
+-----------------------------------------
 
 Wie lassen sich die zuvor genannten Probleme angehen?
 
@@ -102,8 +101,7 @@ Wie lassen sich die zuvor genannten Probleme angehen?
 
 Eine Pipeline ist eine ausführbare Spezifikation aller Schritte, um eine neue Version einer Software auszuliefern.
 
-GitLab bietet eine integrierte Lösung für CI/CD an, die es Entwicklern ermöglicht, ihre Builds, Tests und Deployments nahtlos zu automatisieren. GitLab CI/CD ist in GitLab integriert und nutzt eine YAML-Datei (`.gitlab-ci.yml`), um Pipelines zu definieren.\
-
+GitLab bietet eine integrierte Lösung für CI/CD an, die es Entwicklern ermöglicht, ihre Builds, Tests und Deployments nahtlos zu automatisieren. GitLab CI/CD ist in GitLab integriert und nutzt eine YAML-Datei (`.gitlab-ci.yml`), um Pipelines zu definieren.<br>
 
 <figure><img src="../.gitbook/assets/devops.11.pipeline.de.png" alt=""><figcaption></figcaption></figure>
 
@@ -261,9 +259,9 @@ jobs:
 
 ### Links und Ressourcen
 
-* [GitLab CI/CD Dokumentation](https://docs.gitlab.com/ee/topics/build\_your\_application.html)
+* [GitLab CI/CD Dokumentation](https://docs.gitlab.com/ee/topics/build_your_application.html)
 * [GitLab CI/CD Pipelines](https://docs.gitlab.com/ee/ci/pipelines/index.html)
-* [Predefined CI/CD variables](https://docs.gitlab.com/ee/ci/variables/predefined\_variables.html)
+* [Predefined CI/CD variables](https://docs.gitlab.com/ee/ci/variables/predefined_variables.html)
 * [Blog: Automated Releases Tutorial](https://about.gitlab.com/blog/2023/11/01/tutorial-automated-release-and-release-notes-with-gitlab/)
 
 
@@ -271,4 +269,4 @@ jobs:
 ###
 
 \
-\
+<br>

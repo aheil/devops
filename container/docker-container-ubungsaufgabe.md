@@ -12,8 +12,7 @@ description: >-
      \
      `wsl.exe --install --no-distribution`
 2. **Erstellen Sie ein Projektverzeichnis:**
-   *   Erstellen Sie ein neues Verzeichnis für Ihr Projekt:\
-
+   *   Erstellen Sie ein neues Verzeichnis für Ihr Projekt:<br>
 
        ```bash
        mkdir my-python-docker-project

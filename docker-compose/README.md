@@ -1,5 +1,6 @@
 ---
 layout:
+  width: default
   title:
     visible: true
   description:
@@ -9,6 +10,14 @@ layout:
   outline:
     visible: true
   pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
     visible: true
 ---
 
@@ -83,8 +92,7 @@ Hier wird ein sogenanntes **Named Volume** mit dem Namen `db_data` definiert. Di
 
 Named Volumes werden in einem **speziellen Verzeichnis auf dem Hostsystem** gespeichert, das **von Docker verwaltet** wird. Der genaue Speicherort kann je nach dem verwendeten Betriebssystem und der Docker-Konfiguration variieren.
 
-Wenn ein Container dieses _Named Volume_ verwendet, werden die Daten, die in dieses Volume geschrieben werden, auf dem Hostsystem gespeichert, anstatt im Dateisystem des Containers selbst. **Dadurch bleiben die Daten auch dann erhalten, wenn der Container beendet oder gelöscht wird**.\
-
+Wenn ein Container dieses _Named Volume_ verwendet, werden die Daten, die in dieses Volume geschrieben werden, auf dem Hostsystem gespeichert, anstatt im Dateisystem des Containers selbst. **Dadurch bleiben die Daten auch dann erhalten, wenn der Container beendet oder gelöscht wird**.<br>
 
 > **OpSec Tip**
 >
@@ -129,6 +137,5 @@ Bearbeiten Sie die Aufgabe [Docker CI Container](https://prof.aheil.de/devops/ue
 * Docker Compose Doku: [https://docs.docker.com/compose/](https://docs.docker.com/compose/)
 * The Official YAML Web  Site: [https://yaml.org/](https://yaml.org/)&#x20;
 
-\
-
+<br>
 

@@ -23,8 +23,7 @@ Erstellen Sie eine Merge-Request-Pipeline, die bei Merge-Requests auf den Hauptb
    * Build (zusätzlich zu Übung 1)
      * Holen Sie die Version aus der build.gradle-Datei und schreiben Sie sie in eine Umgebungsdatei, die in der QA-Stage verwendet wird.
    * Test
-   * QA\
-
+   * QA<br>
      * Schreiben Sie ein Bash-Skript, das überprüft, ob der Changelog im Merge-Request aktualisiert wurde. Wenn der Changelog nicht aktualisiert wurde, sollte die Pipeline fehlschlagen.
      * Schreiben Sie ein Bash-Skript, das überprüft, ob die neueste Version im CHANGELOG.md dieselbe ist wie in der build.gradle-Datei. Wenn die Versionen nicht übereinstimmen, sollte die Pipeline fehlschlagen.
 

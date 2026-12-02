@@ -1,4 +1,4 @@
-# Traefik: Reverse Proxy für Container
+# Traefik
 
 ## Lernziele
 
@@ -20,9 +20,9 @@ Nach dieser Vorlesung können Sie:
 
 ### Das Port-Problem
 
-Aus der [Docker-Compose-Einheit](../docker-compose/README.md) kennen Sie Port-Mappings wie `8080:80`. Jeder Port auf dem Host kann aber nur von einem Prozess belegt werden. Mit mehreren Diensten entstehen schnell Adressen wie:
+Aus der [Docker-Compose-Einheit](../docker-compose/) kennen Sie Port-Mappings wie `8080:80`. Jeder Port auf dem Host kann aber nur von einem Prozess belegt werden. Mit mehreren Diensten entstehen schnell Adressen wie:
 
-```text
+```
 http://server:8080   → Frontend
 http://server:8081   → API
 http://server:8082   → Dashboard
@@ -34,7 +34,7 @@ Das ist für Nutzerinnen und Nutzer unpraktisch, schwer abzusichern (jeder Port 
 
 Ein **Reverse Proxy** nimmt alle eingehenden Anfragen an einer zentralen Stelle entgegen und leitet sie anhand von Regeln an den passenden Dienst im Hintergrund weiter:
 
-```text
+```
                          ┌──────────────┐     ┌────────────┐
  https://app.example  ──▶│              │────▶│  Frontend  │
  https://api.example  ──▶│ Reverse Proxy│────▶│  API       │
@@ -42,7 +42,7 @@ Ein **Reverse Proxy** nimmt alle eingehenden Anfragen an einer zentralen Stelle 
         monitor          └──────────────┘     └────────────┘
 ```
 
-![Reverse Proxy](../img/devops.02.reverseproxy.de.png)
+![Reverse Proxy](../.gitbook/assets/devops.02.reverseproxy.de.png)
 
 Typische Aufgaben eines Reverse Proxys:
 
@@ -51,7 +51,7 @@ Typische Aufgaben eines Reverse Proxys:
 * **Lastverteilung:** Anfragen auf mehrere Instanzen eines Dienstes verteilen,
 * **Querschnittsfunktionen:** Authentifizierung, Rate Limiting, Header, Weiterleitungen, Logging.
 
-**Abgrenzung:** Ein *Forward Proxy* handelt im Auftrag der Clients (z. B. ein Firmen-Proxy für den Internetzugang). Ein *Reverse Proxy* handelt im Auftrag der Server.
+**Abgrenzung:** Ein _Forward Proxy_ handelt im Auftrag der Clients (z. B. ein Firmen-Proxy für den Internetzugang). Ein _Reverse Proxy_ handelt im Auftrag der Server.
 
 ### Klassisch vs. dynamisch
 
@@ -65,7 +65,7 @@ In Container-Umgebungen ändern sich Dienste aber häufig: Container werden gest
 
 ## 2. Die Bausteine von Traefik
 
-```text
+```
  Anfrage ──▶ EntryPoint ──▶ Router ──▶ Middleware(s) ──▶ Service ──▶ Container
              (:80, :443)    (Regel)    (optional)        (Ziele)
 ```
@@ -84,11 +84,11 @@ In Container-Umgebungen ändern sich Dienste aber häufig: Container werden gest
 
 Traefik trennt zwei Arten von Konfiguration:
 
-| | Statische Konfiguration | Dynamische Konfiguration |
-|---|---|---|
-| **Was?** | EntryPoints, Provider, Logs, Dashboard | Router, Middlewares, Services, TLS-Zertifikate |
-| **Wann gelesen?** | Beim Start von Traefik | Laufend, ohne Neustart |
-| **Woher?** | Kommandozeile, `traefik.yml`, Umgebungsvariablen | Docker-Labels, Dateien, Kubernetes-Ressourcen |
+|                   | Statische Konfiguration                          | Dynamische Konfiguration                       |
+| ----------------- | ------------------------------------------------ | ---------------------------------------------- |
+| **Was?**          | EntryPoints, Provider, Logs, Dashboard           | Router, Middlewares, Services, TLS-Zertifikate |
+| **Wann gelesen?** | Beim Start von Traefik                           | Laufend, ohne Neustart                         |
+| **Woher?**        | Kommandozeile, `traefik.yml`, Umgebungsvariablen | Docker-Labels, Dateien, Kubernetes-Ressourcen  |
 
 Statische Konfiguration als Kommandozeilenargumente:
 
@@ -171,16 +171,16 @@ curl -H "Host: whoami.localhost" http://127.0.0.1/
 
 Labels folgen dem Muster:
 
-```text
+```
 traefik.http.<art>.<name>.<option>=<wert>
 ```
 
-| Label | Bedeutung |
-|---|---|
-| `traefik.http.routers.whoami.rule=...` | Regel für den Router `whoami` |
-| `traefik.http.routers.whoami.entrypoints=web` | Router nur auf dem EntryPoint `web` |
-| `traefik.http.routers.whoami.middlewares=auth@docker` | Middleware `auth` (aus dem Docker-Provider) anwenden |
-| `traefik.http.services.whoami.loadbalancer.server.port=80` | Ziel-Port im Container |
+| Label                                                      | Bedeutung                                            |
+| ---------------------------------------------------------- | ---------------------------------------------------- |
+| `traefik.http.routers.whoami.rule=...`                     | Regel für den Router `whoami`                        |
+| `traefik.http.routers.whoami.entrypoints=web`              | Router nur auf dem EntryPoint `web`                  |
+| `traefik.http.routers.whoami.middlewares=auth@docker`      | Middleware `auth` (aus dem Docker-Provider) anwenden |
+| `traefik.http.services.whoami.loadbalancer.server.port=80` | Ziel-Port im Container                               |
 
 Traefik erzeugt für einen Container automatisch einen Service. Den Port müssen Sie nur angeben, wenn der Container mehrere Ports freigibt oder Traefik den richtigen Port nicht erkennen kann. Im Zweifel angeben – das macht die Konfiguration eindeutig.
 
@@ -194,7 +194,7 @@ Traefik muss die Container über ein gemeinsames Docker-Netzwerk erreichen könn
 
 Router-Regeln können kombiniert werden:
 
-```text
+```
 Host(`app.localhost`)
 Host(`app.localhost`) && PathPrefix(`/api`)
 Host(`a.localhost`) || Host(`b.localhost`)
@@ -252,13 +252,13 @@ Basic Auth überträgt die Zugangsdaten bei jeder Anfrage. Sie darf daher nur ü
 
 ### Weitere häufige Middlewares
 
-| Middleware | Zweck |
-|---|---|
-| `redirectscheme` | HTTP auf HTTPS umleiten |
-| `ratelimit` | Anzahl der Anfragen pro Zeit begrenzen |
-| `headers` | Sicherheits-Header setzen, z. B. HSTS |
-| `ipallowlist` | Zugriff auf bestimmte IP-Bereiche beschränken |
-| `compress` | Antworten komprimieren |
+| Middleware       | Zweck                                         |
+| ---------------- | --------------------------------------------- |
+| `redirectscheme` | HTTP auf HTTPS umleiten                       |
+| `ratelimit`      | Anzahl der Anfragen pro Zeit begrenzen        |
+| `headers`        | Sicherheits-Header setzen, z. B. HSTS         |
+| `ipallowlist`    | Zugriff auf bestimmte IP-Bereiche beschränken |
+| `compress`       | Antworten komprimieren                        |
 
 Beispiel Rate Limit:
 
@@ -360,12 +360,12 @@ Weitere Hilfen:
 
 ### Typische Fehler
 
-| Symptom | Mögliche Ursache |
-|---|---|
-| `404 page not found` | Kein Router passt: Regel, Hostname oder EntryPoint prüfen; fehlt `traefik.enable=true`? |
-| `502 Bad Gateway` | Router passt, aber der Container ist nicht erreichbar: falscher Port, falsches Netzwerk |
-| `504 Gateway Timeout` | Container antwortet nicht rechtzeitig |
-| Router erscheint nicht im Dashboard | Tippfehler in Labels, Backticks fehlen in der Regel, Container läuft nicht |
+| Symptom                             | Mögliche Ursache                                                                        |
+| ----------------------------------- | --------------------------------------------------------------------------------------- |
+| `404 page not found`                | Kein Router passt: Regel, Hostname oder EntryPoint prüfen; fehlt `traefik.enable=true`? |
+| `502 Bad Gateway`                   | Router passt, aber der Container ist nicht erreichbar: falscher Port, falsches Netzwerk |
+| `504 Gateway Timeout`               | Container antwortet nicht rechtzeitig                                                   |
+| Router erscheint nicht im Dashboard | Tippfehler in Labels, Backticks fehlen in der Regel, Container läuft nicht              |
 
 ***
 

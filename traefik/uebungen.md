@@ -1,10 +1,10 @@
-# Traefik Schritt für Schritt: Übungsaufgaben
+# Traefik Schritt-für-Schritt-Übungen
 
-In diesen Übungen setzen Sie die Inhalte der [Traefik-Vorlesung](README.md) praktisch um. Sie beginnen mit einem einzelnen Dienst hinter Traefik und bauen daraus schrittweise einen kleinen Stack mit mehreren Diensten, HTTPS, Middlewares und Lastverteilung.
+In diesen Übungen setzen Sie die Inhalte der [Traefik-Vorlesung](./) praktisch um. Sie beginnen mit einem einzelnen Dienst hinter Traefik und bauen daraus schrittweise einen kleinen Stack mit mehreren Diensten, HTTPS, Middlewares und Lastverteilung.
 
 ## Voraussetzungen
 
-* Docker und Docker Compose (Plugin `docker compose`), siehe [Docker-Compose-Einheit](../docker-compose/README.md)
+* Docker und Docker Compose (Plugin `docker compose`), siehe [Docker-Compose-Einheit](../docker-compose/)
 * `curl`
 * Die Ports 80, 443 und 8080 sind auf Ihrem Rechner frei
 
@@ -58,8 +58,27 @@ services:
 
 ```sh
 docker compose up -d
-docker compose logs traefik
 ```
+
+### Lassen Sie sich den laufenden Container anzeigen
+
+```bash
+docker container ls 
+```
+
+
+
+<figure><img src="../.gitbook/assets/Bildschirmfoto 2026-12-02 um 11.13.03.png" alt=""><figcaption></figcaption></figure>
+
+
+
+Prüfen Sie das Log File des Containers&#x20;
+
+```bash
+docker logs {container-id}
+```
+
+###
 
 ### Prüfen
 

@@ -44,7 +44,7 @@ Für eine zügige Wertschöpfung...
 
 ## **Deployment-Durchlaufzeiten**
 
-[![](https://github.com/aheil/devops/raw/main/img/devops.03.deplyment\_durchlaufzeiten.png)](img/devops.03.deplyment\_durchlaufzeiten.png)
+[![](https://github.com/aheil/devops/raw/main/img/devops.03.deplyment_durchlaufzeiten.png)](https://github.com/aheil/devops/blob/main/img/devops.03.deplyment_durchlaufzeiten.png)
 
 * Deployment Durchlaufzeiten beginnen mit dem Check-In, enden mit dem Deployment und
 * sind Teil der Verarbeitungszeit.
@@ -84,7 +84,7 @@ Für eine zügige Wertschöpfung...
 
 \*\*%C/A am Beispiel \*\*
 
-[![](https://github.com/aheil/devops/raw/main/img/devops.03.ac.png)](img/devops.03.ac.png)
+[![](https://github.com/aheil/devops/raw/main/img/devops.03.ac.png)](https://github.com/aheil/devops/blob/main/img/devops.03.ac.png)
 
 * Um möglichst schnelle Deployment Durchläufe zu erreichen ist eine hohe %C/A erforderlich
   * Wieviel kann ohne CAC getestet werden
@@ -126,7 +126,7 @@ In Technologiewerteketten ist nicht ersichtlich
 * Sprint-Planungs-Boards
 * Kanban Boards
 
-[![](https://github.com/aheil/devops/raw/main/img/devops.03.board.png)](img/devops.03.board.png)
+[![](https://github.com/aheil/devops/raw/main/img/devops.03.board.png)](https://github.com/aheil/devops/blob/main/img/devops.03.board.png)
 
 > Mehr dazu später im Abschnitt Kanban.
 
@@ -220,7 +220,7 @@ Bei jeder Übergabe
 * Optimierungen vor dem Flaschenhals verschlimmern den Rückstau
 * Optimierungen nach dem Flaschenhals verschlimmern die Idle-Zeit
 
-\-[![](https://github.com/aheil/devops/raw/main/img/devops.03.flaschenhals.png)](img/devops.03.flaschenhals.png)
+-[![](https://github.com/aheil/devops/raw/main/img/devops.03.flaschenhals.png)](https://github.com/aheil/devops/blob/main/img/devops.03.flaschenhals.png)
 
 \*\*Fünf fokussierende Schritte
 

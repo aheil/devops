@@ -32,7 +32,6 @@ Egal, wie lange der gesamte Prozess vom Code-Commit bis zum Production-Deploymen
 **Hinweis**: Sie können zur Recherche Möglichkeiten generativer KI verwenden (ChatGPT, Microsoft Copilot etc.) verwenden. Ihr Bericht soll sich jedoch auf Ihr konkretes Labor-Projekt beziehen. Fertigen Sie Ihren Bericht und dazugehörige daher "von Hand" an. &#x20;
 
 \
-\
+<br>
 
-
-\
+<br>

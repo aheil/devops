@@ -18,20 +18,17 @@ Erstellen Sie eine Docker-Compose-Datei, die eine Anwendung startet, die eine Um
 * Verwenden Sie ein beliebiges Image&#x20;
 * Nutzen Sie das [command ](https://docs.docker.com/compose/compose-file/05-services/#command)Element und führend damit folgenden Befehl aus:\
   \
-  `sh -c "echo Hallo $$MSG"`\
-
+  `sh -c "echo Hallo $$MSG"`<br>
 * Setzen Sie mit dem [environment](https://docs.docker.com/compose/compose-file/05-services/#environment) Element eine Umgebungsvariable `MSG` und weisen Ihr den Wert "Welt" zu.&#x20;
 * Führen Sie  den Befehl `docker-compose up` aus. Die Anwendung wird gestartet und sollte "Hallo Welt" ausgeben.
 
-Ihre Ausgabe sollte ähnlich zu folgender sein: \
-
+Ihre Ausgabe sollte ähnlich zu folgender sein: <br>
 
 <figure><img src="../.gitbook/assets/image (2).png" alt="" width="256"><figcaption></figcaption></figure>
 
 * Löschen Sie nun den environment Eintrag aus der _docker-compose.yml_ Datei.&#x20;
 * Legen Sie im gleichen Ordner, eine Datei an mit dem Namen **.env**&#x20;
-*   Schreiben Sie in die Datei eine Variable \
-
+*   Schreiben Sie in die Datei eine Variable <br>
 
     ```properties
     MSG=SEB4
@@ -59,14 +56,13 @@ Erstellen Sie ein Compose-Projekt, das eine Datenbank enthält und einen Persist
 
 Erstellen Sie ein Compose-Projekt, das eine Datenbank wie aus Aufgabe 3, ein Webserver wie aus Aufgabe 1 und zusätzlich ein Node.js Server startet.&#x20;
 
-Stellen Sie mittels [depends\_on](https://docs.docker.com/compose/compose-file/05-services/#depends\_on) sicher, dass der MySQL Server vor dem Node-Server startet.
+Stellen Sie mittels [depends\_on](https://docs.docker.com/compose/compose-file/05-services/#depends_on) sicher, dass der MySQL Server vor dem Node-Server startet.
 
 ### Aufgabe 5: Skalierung&#x20;
 
 Erweitern Sie das vorhandene Docker-Compose-Projekt aus Übung 4, um die Skalierung des Backend-Dienstes zu ermöglichen.
 
-Variante 1: Nutzen Sie das [deploy ](https://docs.docker.com/compose/compose-file/deploy/)Element um 3 Replicas des Backends zu erzeugen. \
-
+Variante 1: Nutzen Sie das [deploy ](https://docs.docker.com/compose/compose-file/deploy/)Element um 3 Replicas des Backends zu erzeugen. <br>
 
 Variante 2: Entfernen Sie das deploy-Element und starten Sie Compose mit folgendem Befehl:\
 \
