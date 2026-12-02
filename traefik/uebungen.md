@@ -30,6 +30,10 @@ curl -H "Host: whoami.localhost" http://127.0.0.1/
 
 Auf Windows können Sie alle Befehle in Git Bash oder WSL ausführen.
 
+{% hint style="info" %}
+Starten Sie `curl` unter Windows mit `curl.exe`
+{% endhint %}
+
 ***
 
 ## Aufgabe 1: Traefik starten und das Dashboard ansehen
